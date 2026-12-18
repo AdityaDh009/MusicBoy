@@ -615,12 +615,42 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -665,7 +695,7 @@
         "uuid": "bc53d817-fd81-4934-93e2-d9752cbb5a1e"
       }
     ],
-    "used_designators": "#PWR1-27,BT1,C1-8,J1-8,R1,RP2350\\-Zero1,SW1-4,U1-2",
+    "used_designators": "#FLG1,#PWR1-47,BT1,C1-8,J1-8,R1,RP2350\\-Zero1,SW1-4,U1-2",
     "variants": []
   },
   "sheets": [
